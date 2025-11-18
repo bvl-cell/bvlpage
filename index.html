@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Página de Drones</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<video autoplay muted loop id="background-video">
+  <source src="fondo-drone.mp4" type="video/mp4" />
+  Tu navegador no soporta video.
+</video>
+<div class="menu-hamburguesa" onclick="toggleMenu()">
+  <div></div>
+  <div></div>
+  <div></div>
+</div>
+<nav id="menu" class="hidden">
+  <button onclick="showTab('historia')">Historia</button>
+  <button onclick="showTab('videos')">Videos y Fotos</button>
+  <button onclick="showTab('contacto')">Contacto</button>
+</nav>
+<main>
+  <section id="historia" class="tab-content active">
+    <h2>Historia de la Página</h2>
+    <p>Esta página muestra videos y fotos de drones...</p>
+  </section>
+  <section id="videos" class="tab-content">
+    <h2>Videos y Fotos</h2>
+    <p>Aquí presento mis capturas con el drone...</p>
+  </section>
+  <section id="contacto" class="tab-content">
+    <h2>Contacto</h2>
+    <a href
